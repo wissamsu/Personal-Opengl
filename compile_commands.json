@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/wissam/Downloads/cpp/opengl/build",
+  "command": "/usr/bin/c++  -F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -std=gnu++17 -F/Library/Developer/CommandLineTools/SDKs/MacOSX12.sdk/System/Library/Frameworks  -o CMakeFiles/SimpleOpenGL.dir/main.cpp.o -c /Users/wissam/Downloads/cpp/opengl/main.cpp",
+  "file": "/Users/wissam/Downloads/cpp/opengl/main.cpp",
+  "output": "CMakeFiles/SimpleOpenGL.dir/main.cpp.o"
+}
+]
